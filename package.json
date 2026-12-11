@@ -11,8 +11,8 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.11",
-    "astro": "^7.4.1",
+    "@astrojs/check": "^0.9.12",
+    "astro": "^7.4.13",
     "dayjs": "^1.11.23",
     "github-markdown-css": "^5.9.0",
     "typescript": "^6.0.3"
